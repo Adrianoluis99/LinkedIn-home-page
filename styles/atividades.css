@@ -1,0 +1,81 @@
+.atividades {
+  background-color: var(--fundo-card);
+  margin: 0 3.2rem 0.8rem 15.4rem;
+  border-radius: 16px;
+  width: 78rem;
+}
+
+.linha-horizontal {
+  padding: 1rem 2.4rem 0 2.2rem;
+  border-bottom: 1px solid var(--secundario-cinza-claro);
+}
+
+.atividades__titulo {
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 3rem;
+}
+
+.seguidores-atividade {
+  margin-bottom: 1.3rem;
+}
+
+.autoria-data {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: 0.8rem;
+}
+
+.autoria-publicacao,
+.data-publicacao {
+  color: var(--secundario-cinza-claro);
+}
+
+.imagem-descricao {
+  display: flex;
+  gap: 0.8rem;
+  margin-bottom: 0.8rem;
+}
+
+.descricao-atividade {
+  color: var(--descricao-atividade);
+}
+
+.reacoes-comentarios {
+  display: flex;
+  position: relative;
+  margin-bottom: 0.8rem;
+}
+
+.ellipse-reacoes {
+  position: absolute;
+}
+
+.ellipse-azul-posicao {
+  left: 0;
+  bottom: 0.2rem;
+}
+
+.ellipse-verde-posicao {
+  left: 0.8rem;
+  bottom: 0.2rem;
+}
+
+.ellipse-laranja-posicao {
+  left: 1.6rem;
+  bottom: 0.2rem;
+}
+
+.comentarios-atividade {
+  margin-left: 60rem;
+}
+
+.atividade-borda-inferior {
+  border-bottom: 1px solid var(--secundario-cinza-claro);
+  margin-bottom: 0.6rem;
+}
+
+.todas-atividades {
+  padding: 0.8rem 31rem;
+}

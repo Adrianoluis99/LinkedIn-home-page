@@ -1,0 +1,112 @@
+.informacoes-perfil {
+  background-color: var(--fundo-card);
+  margin: 2.4rem 3.2rem 0.8rem 15.4rem;
+  border-radius: 16px;
+  width: 78rem;
+  position: relative;
+}
+
+.container-informacoes-perfil {
+  padding: 5.6rem 8.7rem 2.4rem 2.4rem;
+  display: flex;
+  gap: 12.9rem;
+}
+
+.perfil__nome {
+  line-height: 3rem;
+  font-size: 2.4rem;
+  font-weight: 600;
+}
+
+.perfil__descricao {
+  font-size: 1.6rem;
+  font-weight: 600;
+  line-height: 2rem;
+  margin-bottom: 0.4rem;
+}
+
+.perfil__sobre {
+  margin-bottom: 0.4rem;
+}
+
+.perfil__local-contato {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin-bottom: 0.4rem;
+}
+
+.perfil__local {
+  color: var(--secundario-cinza-claro);
+}
+
+.ellipse {
+  background-color: var(--secundario-cinza-claro);
+  width: 2px;
+  height: 2px;
+  border-radius: 1px;
+}
+
+.perfil__contato {
+  color: var(--cor-azul);
+  font-weight: 700;
+}
+
+.conexoes {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-bottom: 0.4rem;
+}
+
+.seguidores,
+.conexoes__conexoes {
+  color: var(--cor-azul);
+  font-weight: 500;
+}
+
+.perfil-acoes {
+  display: flex;
+  gap: 0.7rem;
+}
+
+.acao-mensagem,
+.acao-mais {
+  font-weight: 500;
+  line-height: 2rem;
+  border-radius: 16px;
+  text-decoration: none;
+}
+
+.acao-mensagem {
+  color: var(--fundo-card);
+  background-color: var(--cor-azul);
+  padding: 0.6rem 2.9rem;
+}
+
+.acao-mais {
+  color: var(--cor-azul);
+  background-color: var(--transparente);
+  padding: 0.6rem 4.85rem;
+  border: 1px solid var(--cor-azul);
+}
+
+.carreira__empresa,
+.carreira__instituicao {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-bottom: 0.8rem;
+}
+
+.nome-empresa,
+.nome-instituicao {
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+.foto-perfil {
+  position: absolute;
+  top: 11.8rem;
+  left: 2.4rem;
+}

@@ -1,0 +1,43 @@
+.formacao {
+  background-color: var(--fundo-card);
+  margin: 0 3.2rem 0.8rem 15.4rem;
+  width: 78rem;
+  height: 12.7rem;
+  border-radius: 16px;
+}
+
+.formacao__titulo {
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 3rem;
+  padding: 0.9rem 56rem 0.8rem 2.4rem;
+}
+
+.item-formacao {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.9rem;
+  padding: 0 54.9rem 2.4rem 2.4rem;
+}
+
+.imagem-formacao {
+  width: 48px;
+}
+
+.formacao-info__instituicao {
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+.formacao-info__curso,
+.formacao-info__data {
+  line-height: 1.6rem;
+}
+
+.formacao-info__curso {
+  margin-bottom: 0.4rem;
+}
+
+.formacao-info__data {
+  color: var(--secundario-cinza-claro);
+}

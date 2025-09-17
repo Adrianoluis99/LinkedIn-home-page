@@ -1,0 +1,86 @@
+.experienias {
+  background-color: var(--fundo-card);
+  margin: 0 3.2rem 0.8rem 15.4rem;
+  padding: 1.6rem 0 1.8rem 2.4rem;
+  border-radius: 16px;
+  width: 75.6rem;
+  height: 32.5rem;
+}
+
+.experienias__titulo {
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 3rem;
+  margin-bottom: 0.8rem;
+}
+
+.experienias__empresa {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-bottom: 0.4rem;
+}
+
+.experienias__empresa__nome {
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+.experienias__empresa__contribuicao {
+  color: var(--secundario-cinza-claro);
+  line-height: 1.6rem;
+}
+
+.itens {
+  margin: 0 0 2rem 2rem;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 2.8rem;
+  margin-bottom: 0.6rem;
+  width: 25.8rem;
+  height: 7.2rem;
+}
+
+.item__detalhe {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  width: 0.9rem;
+  height: 6.1rem;
+}
+
+.detalhe__ellipse {
+  background-color: var(--ellipse-experiencias);
+  width: 0.9rem;
+  height: 0.9rem;
+  border-radius: 5px;
+}
+
+.detalhe__timeline {
+  background-color: var(--secundario-cinza-claro);
+  width: 0.1rem;
+  height: 4.8rem;
+}
+
+.experiencia__vaga {
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+.experiencia__formato,
+.experiencia__contribuicao {
+  line-height: 1.6rem;
+}
+
+.experiencia__contribuicao,
+.experiencia__local {
+  color: var(--secundario-cinza-claro);
+}
+
+.experiencia__local {
+  line-height: 2rem;
+}

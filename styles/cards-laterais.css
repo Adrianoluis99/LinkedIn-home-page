@@ -1,0 +1,54 @@
+.card-lateral-1 {
+  position: absolute;
+  top: 7.6rem;
+  left: 96.6rem;
+}
+
+.card-lateral-2 {
+  position: absolute;
+  top: 65.1rem;
+  left: 96.6rem;
+}
+
+.card-lateral {
+  background-color: var(--fundo-card);
+  padding: 1.6rem 2rem 1.6rem 1.6rem;
+  width: 32rem;
+  border-radius: 16px;
+}
+
+.card-lateral__titulo {
+  font-size: 1.6rem;
+  line-height: 2rem;
+}
+
+.card-lateral__item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8rem;
+  margin-top: 1.6rem;
+  padding-bottom: 1rem;
+}
+
+.informacoes__nome {
+  color: var(--descricao-atividade);
+  line-height: 1.7rem;
+  margin-bottom: 0.1rem;
+}
+
+.informacoes__descricao {
+  color: var(--secundario-cinza-claro);
+  font-size: 1.2rem;
+  font-weight: 400;
+  line-height: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.card-lateral__link {
+  color: var(--descricao-atividade);
+  background-color: transparent;
+  text-decoration: none;
+  border: 1px solid var(--primario-branco);
+  border-radius: 16px;
+  padding: 0.7rem 1.6rem;
+}

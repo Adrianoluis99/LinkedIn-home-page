@@ -1,0 +1,82 @@
+.cabecalho {
+  display: flex;
+  background-color: var(--fundo-card);
+}
+
+.container-1 {
+  display: flex;
+  text-align: center;
+  align-items: center;
+  padding: 0.7rem 0.4rem 0.7rem 15.3rem;
+  border-right: 1px solid var(--secundario-cinza-claro);
+}
+
+.container-2 {
+  padding: 0.7rem 38.5rem 0.7rem 0.4rem;
+}
+
+.input-pesquisa {
+  margin: 0.2rem 9.2rem 0.2rem 0.8rem;
+  padding-left: 4rem;
+  background-color: var(--input);
+  background-image: url("../assets/lupa.svg");
+  background-repeat: no-repeat;
+  background-position: 1rem;
+  background-size: 1.75rem;
+  width: 28rem;
+  height: 3.4rem;
+  border: none;
+  border-radius: 4px;
+  color: var(--primario-branco);
+}
+
+.input-pesquisa::placeholder {
+  font-family: var(--fonte);
+  font-size: 1.4rem;
+  font-weight: 400;
+  color: var(--primario-branco);
+}
+
+.links {
+  display: flex;
+}
+
+.link {
+  width: 8rem;
+  height: 3.8rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.inicio {
+  padding: 0.3rem 0.4rem;
+}
+
+.minha-rede {
+  padding: 0.4rem 0.1rem;
+}
+
+.vagas {
+  padding: 0.2rem 0.2rem 0.3rem 0.2rem;
+}
+
+.mensagens {
+  padding: 0.2rem;
+}
+
+.notificacoes {
+  padding: 0.2rem 0.4rem;
+}
+
+.solucoes {
+  padding: 0.4rem;
+}
+
+.link__texto {
+  font-size: 1.2rem;
+  width: 8rem;
+  height: 1.4rem;
+}

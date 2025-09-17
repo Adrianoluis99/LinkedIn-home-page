@@ -1,0 +1,49 @@
+@import url(styles/cabecalho.css);
+@import url(styles/perfil.css);
+@import url(styles/destaques.css);
+@import url(styles/atividades.css);
+@import url(styles/sobre.css);
+@import url(styles/experiencias.css);
+@import url(styles/formacao.css);
+@import url(styles/idiomas.css);
+@import url(styles/cards-laterais.css);
+
+:root {
+  --primario-branco: #ffffffe5;
+  --secundario-cinza-claro: #ffffff99;
+  --descricao-atividade: #ffffff;
+  --cor-azul: #70b5f9;
+  --cor-escuro: #000000bf;
+  --fundo-card: #1b2226;
+  --transparente: #ffffff00;
+  --input: #38434f;
+  --ellipse-azul: #378fe9;
+  --ellipse-verde: #6dae4f;
+  --ellipse-laranja: #df704d;
+  --ellipse-experiencias: #d9d9d9;
+  --fonte: "Roboto";
+  --fonte-card-lateral: "Inter";
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  background-color: #000000;
+  color: var(--primario-branco);
+  font-family: var(--fonte);
+  font-size: 1.4rem;
+  font-weight: 400;
+}
+
+p,
+h3,
+h4 {
+  line-height: 2rem;
+}
+
+.card-lateral {
+  font-family: var(--fonte-card-lateral);
+  font-weight: 700;
+}

@@ -1,0 +1,19 @@
+.sobre {
+  background-color: var(--fundo-card);
+  margin: 0 3.2rem 0.8rem 15.4rem;
+  border-radius: 16px;
+  width: 78rem;
+}
+
+.sobre__titulo {
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 3rem;
+  padding: 1.6rem 0 0.8rem 2.4rem;
+}
+
+.sobre__texto {
+  color: var(descricao-atividade);
+  padding: 0 2.4rem 1.6rem 2.4rem;
+  width: 73.2rem;
+}

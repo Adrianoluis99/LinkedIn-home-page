@@ -1,0 +1,78 @@
+.destaques {
+  background-color: var(--fundo-card);
+  margin: 0 3.2rem 1.4rem 15.4rem;
+  padding: 1.6rem 0 2.2rem 0;
+  width: 78rem;
+  border-radius: 16px;
+}
+
+.destaques__titulo {
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 3rem;
+  margin: 0 0 0.8rem 2.4rem;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 1.7rem;
+}
+
+.card {
+  border: 1px solid var(--secundario-cinza-claro);
+  border-radius: 8px;
+}
+
+.card__titulo {
+  color: var(--secundario-cinza-claro);
+  font-size: 1.2rem;
+  line-height: 2rem;
+  margin: 1.2rem 0 0 1.4rem;
+}
+
+.card__legenda {
+  margin: 0 1.8rem 0.4rem 1.4rem;
+}
+
+.card__engajamento {
+  margin: 0.4rem;
+  position: relative;
+  display: flex;
+}
+
+.ellipse-reacoes {
+  width: 16px;
+  height: 16px;
+  border-radius: 10px;
+  position: absolute;
+}
+
+.ellipse-azul {
+  background-color: var(--ellipse-azul);
+  left: 0;
+  bottom: 0.2rem;
+}
+
+.ellipse-verde {
+  background-color: var(--ellipse-verde);
+  left: 0.8rem;
+  bottom: 0.2rem;
+}
+.ellipse-laranja {
+  background-color: var(--ellipse-laranja);
+  left: 1.6rem;
+  bottom: 0.2rem;
+}
+
+.reacoes {
+  color: var(--secundario-cinza-claro);
+  font-size: 1.2rem;
+  margin-left: 3.6rem;
+}
+
+.comentarios {
+  color: var(--secundario-cinza-claro);
+  font-size: 1.2rem;
+  margin-left: 9.5rem;
+}

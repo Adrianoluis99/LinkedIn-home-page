@@ -1,0 +1,37 @@
+.idiomas {
+  background-color: var(--fundo-card);
+  margin: 0 3.2rem 6.1rem 15.4rem;
+  width: 78rem;
+  height: 22rem;
+  border-radius: 16px;
+}
+
+.idiomas__titulo {
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 3rem;
+  padding: 1.6rem 68.5rem 0.8rem 2.4rem;
+}
+
+.idiomas__item {
+  margin: 0 5.7rem 1.6rem 2.4rem;
+}
+
+.idiomas-separacao {
+  padding-bottom: 1.2rem;
+  border-bottom: 1px solid var(--secundario-cinza-claro);
+}
+
+.item__lingua,
+.item__fluencia {
+  line-height: 3rem;
+}
+.item__lingua {
+  color: var(--descricao-atividade);
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+.item__fluencia {
+  color: var(--secundario-cinza-claro);
+}

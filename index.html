@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LinkedIn</title>
+    <link rel="stylesheet" href="reset.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="cabecalho">
+      <section class="container-1">
+        <img src="./assets/logo.svg" alt="Logo do LinkedIn" class="logo" />
+        <input type="text" placeholder="Pesquisar" class="input-pesquisa" />
+        <div class="links">
+          <div class="link">
+            <img
+              src="./assets/inicio.svg"
+              alt="ícone de home"
+              class="link__imagem inicio"
+            />
+            <p class="link__texto">Início</p>
+          </div>
+          <div class="link">
+            <img
+              src="./assets/contatos.svg"
+              alt="ícone de contatos"
+              class="link__imagem minha-rede"
+            />
+            <p class="link__texto">Minha rede</p>
+          </div>
+          <div class="link">
+            <img
+              src="./assets/vagas.svg"
+              alt="ícone de vagas de trabalho"
+              class="link__imagem vagas"
+            />
+            <p class="link__texto">Vagas</p>
+          </div>
+          <div class="link">
+            <img
+              src="./assets/mensagem.svg"
+              alt="ícone de mensagens"
+              class="link__imagem mensagens"
+            />
+            <p class="link__texto">Mensagens</p>
+          </div>
+          <div class="link">
+            <img
+              src="./assets/notificacao.svg"
+              alt="ícone de notificações"
+              class="link__imagem notificacoes"
+            />
+            <p class="link__texto">Notificações</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="container-2">
+        <div class="links">
+          <div class="link">
+            <img
+              src="./assets/solucoes.svg"
+              alt="ícone de configurações"
+              class="link__imagem solucoes"
+            />
+            <p class="link__texto">Soluções</p>
+          </div>
+        </div>
+      </section>
+    </header>
+
+    <section class="informacoes-perfil">
+      <img
+        src="./assets/foto-perfil.svg"
+        alt="Imagem de perfil"
+        class="foto-perfil"
+      />
+      <div class="container-imagem-fundo">
+        <img
+          src="./assets/imagem-de-capa.svg"
+          alt="Imagem de fundo de capa do perfil"
+        />
+      </div>
+
+      <div class="container-informacoes-perfil">
+        <div class="perfil">
+          <h1 class="perfil__nome">Nome Sobrenome</h1>
+          <h2 class="perfil__descricao">
+            Desenvolvedora | HTML | CSS | Typescript | Node
+          </h2>
+          <p class="perfil__sobre">
+            Fala sobre #javascript, #frontend, #reactjs, e #backend
+          </p>
+
+          <div class="perfil__local-contato">
+            <p class="perfil__local">Cidade, estado e país</p>
+            <span class="ellipse"></span>
+            <p class="perfil__contato">informações de contato</p>
+          </div>
+
+          <div class="conexoes">
+            <p class="seguidores">??? seguidores</p>
+            <span class="ellipse"></span>
+            <p class="conexoes__conexoes">??? conexões</p>
+          </div>
+
+          <div class="perfil-acoes">
+            <a href="#" class="acao-mensagem">Mensagem</a>
+            <a href="#" class="acao-mais">Mais</a>
+          </div>
+        </div>
+
+        <div class="carreira">
+          <div class="carreira__empresa">
+            <img
+              src="./assets/foto-empresa.svg"
+              alt="Imagem do prédio da empresa"
+              class="foto-empresa"
+            />
+            <p class="nome-empresa">Empresa</p>
+          </div>
+
+          <div class="carreira__instituicao">
+            <img
+              src="./assets/foto-instituicao.svg"
+              alt="Imagem da instituição"
+              class="foto-instituicao"
+            />
+            <p class="nome-instituicao">Instituição de ensino</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="destaques">
+      <h2 class="destaques__titulo">Destaques</h2>
+      <div class="cards">
+        <div class="card">
+          <h2 class="card__titulo">Publicação</h2>
+          <h3 class="card__legenda">Legenda da primeira publicaçã...</h3>
+          <img
+            src="./assets/publicacao-1.svg"
+            alt="Imagem de um projeto sendo feito no vscode com fundo rosa"
+            class="card__imagem"
+          />
+          <div class="card__engajamento">
+            <span class="ellipse-reacoes ellipse-azul"></span>
+            <span class="ellipse-reacoes ellipse-verde"></span>
+            <span class="ellipse-reacoes ellipse-laranja"></span>
+            <p class="reacoes">124</p>
+            <p class="comentarios">5 comentários</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2 class="card__titulo">Publicação</h2>
+          <h3 class="card__legenda">Legenda da segunda publicaçã...</h3>
+          <img
+            src="./assets/publicacao-2.svg"
+            alt="Imagem de um projeto sendo feito no vscode com fundo cinza"
+            class="card__imagem"
+          />
+          <div class="card__engajamento">
+            <span class="ellipse-reacoes ellipse-azul"></span>
+            <span class="ellipse-reacoes ellipse-verde"></span>
+            <span class="ellipse-reacoes ellipse-laranja"></span>
+            <p class="reacoes">124</p>
+            <p class="comentarios">5 comentários</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2 class="card__titulo">Publicação</h2>
+          <h3 class="card__legenda">Legenda da terceira publicaçã...</h3>
+          <img
+            src="./assets/publicacao-3.svg"
+            alt="Imagem de um projeto sendo feito no vscode com fundo amarelo"
+            class="card__imagem"
+          />
+          <div class="card__engajamento">
+            <span class="ellipse-reacoes ellipse-azul"></span>
+            <span class="ellipse-reacoes ellipse-verde"></span>
+            <span class="ellipse-reacoes ellipse-laranja"></span>
+            <p class="reacoes">124</p>
+            <p class="comentarios">5 comentários</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="atividades">
+      <div class="linha-horizontal">
+        <h2 class="atividades__titulo">Atividades</h2>
+        <p class="seguidores seguidores-atividade">??? seguidores</p>
+        <div class="atividade atividade-borda-inferior">
+          <div class="autoria-data">
+            <h3 class="autoria-publicacao">Nome Sobrenome publicou isso</h3>
+            <span class="ellipse"></span>
+            <h4 class="data-publicacao">1 sem</h4>
+          </div>
+
+          <div class="imagem-descricao">
+            <img
+              src="./assets/atividade-1.svg"
+              alt="Imagem de um projeto sendo feito no vscode com fundo rosa"
+              class="atividade-1"
+            />
+            <p class="descricao-atividade">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+              enim ad minim veniam, quis nostrud exercitation ullamco laboris
+              nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in
+              reprehenderit in voluptate velit esse cillum dolore eu...
+            </p>
+          </div>
+
+          <div class="reacoes-comentarios">
+            <span
+              class="ellipse-reacoes ellipse-azul ellipse-azul-posicao"
+            ></span>
+            <span
+              class="ellipse-reacoes ellipse-verde ellipse-verde-posicao"
+            ></span>
+            <span
+              class="ellipse-reacoes ellipse-laranja ellipse-laranja-posicao"
+            ></span>
+            <p class="reacoes reacoes-atividade">124</p>
+            <p class="comentarios comentarios-atividade">5 comentários</p>
+          </div>
+        </div>
+
+        <div class="atividade">
+          <div class="autoria-data">
+            <h3 class="autoria-publicacao">Nome Sobrenome publicou isso</h3>
+            <span class="ellipse"></span>
+            <h4 class="data-publicacao">1 sem</h4>
+          </div>
+
+          <div class="imagem-descricao">
+            <img
+              src="./assets/atividade-2.svg"
+              alt="Imagem de um projeto sendo feito no vscode com fundo cinza"
+              class="atividade-2"
+            />
+            <p class="descricao-atividade">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+              enim ad minim veniam, quis nostrud exercitation ullamco laboris
+              nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in
+              reprehenderit in voluptate velit esse cillum dolore eu...
+            </p>
+          </div>
+
+          <div class="reacoes-comentarios">
+            <span
+              class="ellipse-reacoes ellipse-azul ellipse-azul-posicao"
+            ></span>
+            <span
+              class="ellipse-reacoes ellipse-verde ellipse-verde-posicao"
+            ></span>
+            <span
+              class="ellipse-reacoes ellipse-laranja ellipse-laranja-posicao"
+            ></span>
+            <p class="reacoes reacoes-atividade">124</p>
+            <p class="comentarios comentarios-atividade">5 comentários</p>
+          </div>
+        </div>
+      </div>
+      <p class="todas-atividades">Exibir todas as atividades</p>
+    </section>
+
+    <section class="sobre">
+      <h2 class="sobre__titulo">Sobre</h2>
+      <p class="sobre__texto">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+        tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
+        veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+        commodo consequat. Duis aute irure dolor in reprehenderit in voluptate
+        velit esse cillum dolore eu fugiat nulla pariatur
+      </p>
+    </section>
+
+    <section class="experienias">
+      <h2 class="experienias__titulo">Experiências</h2>
+      <div class="experienias__empresa">
+        <img
+          src="./assets/empresa-foto.svg"
+          alt="Imagem do prédio da empresa"
+        />
+        <div class="empresa__nome-contribuicao">
+          <h3 class="experienias__empresa__nome">Empresa</h3>
+          <p class="experienias__empresa__contribuicao">1 a 7 m</p>
+        </div>
+      </div>
+
+      <div class="itens">
+        <div class="item">
+          <div class="item__detalhe">
+            <span class="detalhe__ellipse"></span>
+            <div class="detalhe__timeline"></div>
+          </div>
+
+          <div class="experiencia">
+            <h4 class="experiencia__vaga">Fullstack Developer</h4>
+            <p class="experiencia__formato">Tempo integral</p>
+            <p class="experiencia__contribuicao">
+              jan de 2022 - o momento • 5 meses
+            </p>
+            <p class="experiencia__local">Cidade, estado e país</p>
+          </div>
+        </div>
+
+        <div class="item">
+          <div class="item__detalhe">
+            <span class="detalhe__ellipse"></span>
+            <div class="detalhe__timeline"></div>
+          </div>
+
+          <div class="experiencia">
+            <h4 class="experiencia__vaga">Fullstack Developer (JR)</h4>
+            <p class="experiencia__formato">Tempo integral</p>
+            <p class="experiencia__contribuicao">
+              jun de 2021 - jan de 2022 • 8 meses
+            </p>
+            <p class="experiencia__local">Cidade, estado e país</p>
+          </div>
+        </div>
+
+        <div class="item">
+          <div class="item__detalhe">
+            <span class="detalhe__ellipse"></span>
+            <div class="detalhe__timeline"></div>
+          </div>
+
+          <div class="experiencia">
+            <h4 class="experiencia__vaga">Front-end Developer</h4>
+            <p class="experiencia__formato">Tempo integral</p>
+            <p class="experiencia__contribuicao">
+              jan de 2021 - jun de 2021 • 6 meses
+            </p>
+            <p class="experiencia__local">Cidade, estado e país</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="formacao">
+      <h2 class="formacao__titulo">Formação acadêmica</h2>
+      <div class="item-formacao">
+        <img
+          src="./assets/foto-instituicao.svg"
+          alt="Imagem da instituição"
+          class="imagem-formacao"
+        />
+        <div class="formacao-info">
+          <h3 class="formacao-info__instituicao">Instituição de ensino</h3>
+          <p class="formacao-info__curso">Nome do curso</p>
+          <p class="formacao-info__data">2015 a 2019</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="idiomas">
+      <h2 class="idiomas__titulo">Idiomas</h2>
+      <div class="idiomas__item idiomas-separacao">
+        <h3 class="item__lingua">Português</h3>
+        <p class="item__fluencia">Fluente ou nativo</p>
+      </div>
+
+      <div class="idiomas__item">
+        <h3 class="item__lingua">Inglês</h3>
+        <p class="item__fluencia">Intermediário</p>
+      </div>
+    </section>
+
+    <section class="card-lateral card-lateral-1">
+      <h2 class="card-lateral__titulo">As pessoas também viram</h2>
+      <div class="card-lateral__item">
+        <img
+          src="./assets/card-lateral-1-perfil-1.svg"
+          alt="Imagem de perfil da pessoa"
+          class="card-lateral__foto-perfil"
+        />
+        <div class="card-lateral__item__informacoes">
+          <h3 class="informacoes__nome">Nome e sobrenome</h3>
+          <p class="informacoes__descricao">
+            Título, cargo e tecnologias. Lorem Ipsum Dolor sit Amet
+          </p>
+          <a href="#" class="card-lateral__link">Enviar mensagem</a>
+        </div>
+      </div>
+
+      <div class="card-lateral__item">
+        <img
+          src="./assets/card-lateral-1-perfil-2.svg"
+          alt="Imagem de perfil da pessoa"
+          class="card-lateral__foto-perfil"
+        />
+        <div class="card-lateral__item__informacoes">
+          <h3 class="informacoes__nome">Nome e sobrenome</h3>
+          <p class="informacoes__descricao">
+            Título, cargo e tecnologias. Lorem Ipsum Dolor sit Amet
+          </p>
+          <a href="#" class="card-lateral__link">Enviar mensagem</a>
+        </div>
+      </div>
+
+      <div class="card-lateral__item">
+        <img
+          src="./assets/card-lateral-1-perfil-3.svg"
+          alt="Imagem de perfil da pessoa"
+          class="card-lateral__foto-perfil"
+        />
+        <div class="card-lateral__item__informacoes">
+          <h3 class="informacoes__nome">Nome e sobrenome</h3>
+          <p class="informacoes__descricao">
+            Título, cargo e tecnologias. Lorem Ipsum Dolor sit Amet
+          </p>
+          <a href="#" class="card-lateral__link">Enviar mensagem</a>
+        </div>
+      </div>
+
+      <div class="card-lateral__item">
+        <img
+          src="./assets/card-lateral-1-perfil-4.svg"
+          alt="Imagem de perfil da pessoa"
+          class="card-lateral__foto-perfil"
+        />
+        <div class="card-lateral__item__informacoes">
+          <h3 class="informacoes__nome">Nome e sobrenome</h3>
+          <p class="informacoes__descricao">
+            Título, cargo e tecnologias. Lorem Ipsum Dolor sit Amet
+          </p>
+          <a href="#" class="card-lateral__link">Enviar mensagem</a>
+        </div>
+      </div>
+
+      <div class="card-lateral__item">
+        <img
+          src="./assets/card-lateral-1-perfil-5.svg"
+          alt="Imagem de perfil da pessoa"
+          class="card-lateral__foto-perfil"
+        />
+        <div class="card-lateral__item__informacoes">
+          <h3 class="informacoes__nome">Nome e sobrenome</h3>
+          <p class="informacoes__descricao">
+            Título, cargo e tecnologias. Lorem Ipsum Dolor sit Amet
+          </p>
+          <a href="#" class="card-lateral__link">Enviar mensagem</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="card-lateral card-lateral-2">
+      <h2 class="card-lateral__titulo">Pessoas que talvez você conheça</h2>
+      <div class="card-lateral__item">
+        <img
+          src="./assets/card-lateral-2-perfil-1.svg"
+          alt="Imagem de perfil da pessoa"
+          class="card-lateral__foto-perfil"
+        />
+        <div class="card-lateral__item__informacoes">
+          <h3 class="informacoes__nome">Nome e sobrenome</h3>
+          <p class="informacoes__descricao">
+            Título, cargo e tecnologias. Lorem Ipsum Dolor sit Amet
+          </p>
+          <a href="#" class="card-lateral__link">Conectar</a>
+        </div>
+      </div>
+
+      <div class="card-lateral__item">
+        <img
+          src="./assets/card-lateral-2-perfil-2.svg"
+          alt="Imagem de perfil da pessoa"
+          class="card-lateral__foto-perfil"
+        />
+        <div class="card-lateral__item__informacoes">
+          <h3 class="informacoes__nome">Nome e sobrenome</h3>
+          <p class="informacoes__descricao">
+            Título, cargo e tecnologias. Lorem Ipsum Dolor sit Amet
+          </p>
+          <a href="#" class="card-lateral__link">Conectar</a>
+        </div>
+      </div>
+
+      <div class="card-lateral__item">
+        <img
+          src="./assets/card-lateral-2-perfil-3.svg"
+          alt="Imagem de perfil da pessoa"
+          class="card-lateral__foto-perfil"
+        />
+        <div class="card-lateral__item__informacoes">
+          <h3 class="informacoes__nome">Nome e sobrenome</h3>
+          <p class="informacoes__descricao">
+            Título, cargo e tecnologias. Lorem Ipsum Dolor sit Amet
+          </p>
+          <a href="#" class="card-lateral__link">Conectar</a>
+        </div>
+      </div>
+
+      <div class="card-lateral__item">
+        <img
+          src="./assets/card-lateral-2-perfil-4.svg"
+          alt="Imagem de perfil da pessoa"
+          class="card-lateral__foto-perfil"
+        />
+        <div class="card-lateral__item__informacoes">
+          <h3 class="informacoes__nome">Nome e sobrenome</h3>
+          <p class="informacoes__descricao">
+            Título, cargo e tecnologias. Lorem Ipsum Dolor sit Amet
+          </p>
+          <a href="#" class="card-lateral__link">Conectar</a>
+        </div>
+      </div>
+
+      <div class="card-lateral__item">
+        <img
+          src="./assets/card-lateral-2-perfil-5.svg"
+          alt="Imagem de perfil da pessoa"
+          class="card-lateral__foto-perfil"
+        />
+        <div class="card-lateral__item__informacoes">
+          <h3 class="informacoes__nome">Nome e sobrenome</h3>
+          <p class="informacoes__descricao">
+            Título, cargo e tecnologias. Lorem Ipsum Dolor sit Amet
+          </p>
+          <a href="#" class="card-lateral__link">Conectar</a>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
